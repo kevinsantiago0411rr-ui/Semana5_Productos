@@ -37,4 +37,26 @@ export class ProductoService {
         })
       );
   }
+
+  actualizar(id: number, producto: ICrearProducto): Observable<IProducto> {
+    return this._http
+      .put<IProducto>(`${this._apiUrl}/${id}`, producto, { withCredentials: true })
+      .pipe(
+        tap((actualizado) => {
+          this.productos.update((actual) =>
+            actual.map((item) => (item.id === id ? actualizado : item))
+          );
+        })
+      );
+  }
+
+  eliminar(id: number): Observable<void> {
+    return this._http
+      .delete<void>(`${this._apiUrl}/${id}`, { withCredentials: true })
+      .pipe(
+        tap(() => {
+          this.productos.update((actual) => actual.filter((item) => item.id !== id));
+        })
+      );
+  }
 }

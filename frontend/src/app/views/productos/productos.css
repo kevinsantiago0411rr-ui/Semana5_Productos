@@ -1,3 +1,124 @@
-.table td, .table th {
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 1.75rem;
+  background: linear-gradient(135deg, #dff4ff 0%, #9fd8ff 50%, #3b82f6 100%);
+  color: #082f49;
+}
+
+.panel-productos {
+  max-width: 1120px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid #7dd3fc;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 30px rgba(3, 105, 161, 0.16);
+}
+
+.titulo-app {
+  color: #0c4a6e;
+  font-weight: 700;
+}
+
+.subtitulo-usuario {
+  color: #0369a1 !important;
+  font-weight: 600;
+}
+
+.btn-celeste-primario {
+  background: linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%);
+  border: 1px solid #0369a1;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.45rem 1rem;
+}
+
+.btn-celeste-primario:hover,
+.btn-celeste-primario:focus {
+  background: linear-gradient(135deg, #0369a1 0%, #1e40af 100%);
+  color: #ffffff;
+}
+
+.btn-celeste-secundario {
+  background-color: #e0f2fe;
+  border: 1px solid #0284c7;
+  color: #0c4a6e;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.45rem 0.95rem;
+}
+
+.btn-celeste-secundario:hover,
+.btn-celeste-secundario:focus {
+  background-color: #bae6fd;
+  color: #082f49;
+}
+
+.btn-accion-editar {
+  background-color: #38bdf8;
+  border: 1px solid #0284c7;
+  color: #082f49;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-accion-editar:hover {
+  background-color: #0ea5e9;
+  color: #ffffff;
+}
+
+.btn-accion-eliminar {
+  background-color: #1e3a8a;
+  border: 1px solid #172554;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-accion-eliminar:hover {
+  background-color: #172554;
+  color: #ffffff;
+}
+
+.btn-accion-guardar {
+  background-color: #0284c7;
+  border: 1px solid #0369a1;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-accion-guardar:hover {
+  background-color: #0369a1;
+  color: #ffffff;
+}
+
+.tabla-celeste {
+  background-color: #ffffff;
+  color: #082f49;
+  border-color: #7dd3fc;
+}
+
+.tabla-celeste thead th {
+  background: linear-gradient(90deg, #0369a1 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+.tabla-celeste tbody tr {
+  background-color: #ffffff;
+  color: #082f49;
+}
+
+.tabla-celeste tbody tr:nth-of-type(even) {
+  background-color: #f0f9ff;
+}
+
+.tabla-celeste tbody td {
+  color: #082f49;
+  border-color: #bae6fd;
   vertical-align: middle;
 }
