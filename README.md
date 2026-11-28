@@ -12,19 +12,6 @@ Semana5_Productos/
 ├── Semana5_Productos.postman_collection.json   # Colección de Postman (Login, Listar y Crear Producto)
 ├── .gitignore                                  # Exclusión de bin/, obj/, node_modules/
 └── README.md                                   # Documentación del proyecto
-cd backend
-dotnet restore
-dotnet run
-
-
-
-
-
-
-
-
-
-
 
 
 
