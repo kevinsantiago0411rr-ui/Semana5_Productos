@@ -1,0 +1,54 @@
+@baseUrl = http://localhost:5247
+
+### 1. Sin sesión -> debe devolver 401 Unauthorized
+GET {{baseUrl}}/api/productos
+
+### 2. Obtener token CSRF/XSRF
+GET {{baseUrl}}/api/auth/csrf
+withCredentials: true
+
+### 3. Login inválido -> debe devolver 401 Unauthorized
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "usuario": "admin",
+  "password": "malapassword"
+}
+
+### 4. Login válido -> debe devolver 200 OK y setear cookie HttpOnly
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "usuario": "admin",
+  "password": "Admin123!"
+}
+
+### 5. Consultar productos con sesión -> debe devolver 200 OK
+GET {{baseUrl}}/api/productos
+
+### 6. Crear producto inválido -> debe devolver 400 Bad Request
+POST {{baseUrl}}/api/productos
+Content-Type: application/json
+
+{
+  "nombre": "Ab",
+  "categoria": "A",
+  "precio": -5,
+  "stock": -1
+}
+
+### 7. Crear producto válido -> debe devolver 201 Created
+POST {{baseUrl}}/api/productos
+Content-Type: application/json
+
+{
+  "nombre": "Monitor LED 24",
+  "categoria": "Pantallas",
+  "precio": 165.00,
+  "stock": 8
+}
+
+### 8. Cerrar sesión -> debe devolver 200 OK
+POST {{baseUrl}}/api/auth/logout

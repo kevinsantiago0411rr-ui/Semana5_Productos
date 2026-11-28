@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Semana5_Productos_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"usuario\": \"admin\",\n  \"password\": \"Admin123!\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5247/api/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5247",
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "Listar Productos",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5247/api/productos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5247",
+          "path": ["api", "productos"]
+        }
+      }
+    },
+    {
+      "name": "Crear Producto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Parlante Bluetooth\",\n  \"categoria\": \"Audio\",\n  \"precio\": 25.00,\n  \"stock\": 10\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5247/api/productos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5247",
+          "path": ["api", "productos"]
+        }
+      }
+    }
+  ]
+}
